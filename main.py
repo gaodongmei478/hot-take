@@ -1,6 +1,6 @@
 """Write the hot take to /output/entry.txt.
 
-One unhedged sentence, and no throat-clearing before the claim.
+One unhedged sentence: no qualifier, no wind-up, the claim first and last.
 """
 
 import os
