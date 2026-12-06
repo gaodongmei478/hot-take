@@ -1,14 +1,11 @@
-"""Write the alarm clock's resignation letter to /output/entry.txt.
+"""Write the post-wipe excuse to /output/entry.txt.
 
-One line, with the numbers the clock has been keeping.
+The sentence you say while the dashboard is still red.
 """
 
 import os
 
-LINE = (
-    "After 1,096 mornings and 3,287 snoozes, I am resigning to pursue a career "
-    "in silence."
-)
+LINE = "I was deleting the old cluster — turns out everything was the old cluster."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
