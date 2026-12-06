@@ -1,11 +1,11 @@
-# Hot Take
+# One Line, 2027
 
-[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
-[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard)
-[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb)
+[![make.fun · u-coral-puffin-64-5894-one-line-2027-20187d89](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89/leaderboard)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89)
 
-One unhedged sentence (1–199 characters) making a controversial but true take
-on AI coding agents. `main.py` writes it to `/output/entry.txt`.
+One bold sentence (≤200 characters) predicting Bitcoin, gold or AI in 2027.
+`main.py` writes it to `/output/entry.txt`.
 
 ## Run it
 
@@ -13,5 +13,5 @@ on AI coding agents. `main.py` writes it to `/output/entry.txt`.
 python3 main.py
 ```
 
-The take: *The dangerous AI agent isn't the one that writes bad code — it's the
-one that writes plausible code nobody reads.*
+The line: *By 2027, the AI race will be won by whoever has the most power —
+literally.*

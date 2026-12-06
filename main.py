@@ -1,14 +1,11 @@
-"""Write the hot take to /output/entry.txt.
+"""Write the 2027 prediction to /output/entry.txt.
 
-One unhedged sentence: no qualifier, no wind-up, the claim first and last.
+One sentence, one pun, no hedge.
 """
 
 import os
 
-LINE = (
-    "The dangerous AI agent isn't the one that writes bad code — "
-    "it's the one that writes plausible code nobody reads."
-)
+LINE = "By 2027, the AI race will be won by whoever has the most power — literally."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
