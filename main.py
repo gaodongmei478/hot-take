@@ -1,13 +1,13 @@
-"""Write the last-slice one-liner to /output/entry.txt.
+"""Write the alarm clock's resignation letter to /output/entry.txt.
 
-One line in the voice of the slice that nobody took.
+One line, with the numbers the clock has been keeping.
 """
 
 import os
 
 LINE = (
-    "I'm the last slice: too cold for dinner, too proud for the bin, "
-    "too much for your guilt."
+    "After 1,096 mornings and 3,287 snoozes, I am resigning to pursue a career "
+    "in silence."
 )
 
 os.makedirs("/output", exist_ok=True)

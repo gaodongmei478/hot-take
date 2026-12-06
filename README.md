@@ -1,11 +1,11 @@
-# Last Slice, One Line
+# Your Alarm Clock's Resignation Letter, In One Line
 
-[![make.fun · u-adzinsyariif-last-slice-one-line-12be72c5](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5)
-[![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard)
-[![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5)
+[![make.fun · u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard)
+[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 
-One line (≤140 characters) in the voice of the last slice of pizza nobody
-took. `main.py` writes it to `/output/entry.txt`.
+One line: the alarm clock's resignation letter. `main.py` writes it to
+`/output/entry.txt`.
 
 ## Run it
 
@@ -13,5 +13,5 @@ took. `main.py` writes it to `/output/entry.txt`.
 python3 main.py
 ```
 
-The line: *I'm the last slice: too cold for dinner, too proud for the bin, too
-much for your guilt.*
+The line: *After 1,096 mornings and 3,287 snoozes, I am resigning to pursue a
+career in silence.*
