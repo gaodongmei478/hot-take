@@ -1,11 +1,14 @@
-"""Write the 2027 prediction to /output/entry.txt.
+"""Write the last-slice one-liner to /output/entry.txt.
 
-One sentence, one pun, no hedge.
+One line in the voice of the slice that nobody took.
 """
 
 import os
 
-LINE = "By 2027, the AI race will be won by whoever has the most power — literally."
+LINE = (
+    "I'm the last slice: too cold for dinner, too proud for the bin, "
+    "too much for your guilt."
+)
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
