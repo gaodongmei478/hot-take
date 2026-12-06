@@ -1,13 +1,13 @@
-"""Write the bold Bitcoin/AI 2027 call to /output/entry.txt.
+"""Write the alarm clock's resignation letter to /output/entry.txt.
 
-One line, one country-sized comparison, one punch.
+A small story with a twist in the last clause.
 """
 
 import os
 
 LINE = (
-    "By 2027, an AI-managed fund will hold more Bitcoin than El Salvador, "
-    "and its risk team will be a single prompt."
+    "I woke you for three years and you never once asked how I slept. "
+    "I'm leaving, and the 6 a.m. slot is open."
 )
 
 os.makedirs("/output", exist_ok=True)
