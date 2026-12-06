@@ -1,10 +1,10 @@
-# The Excuse You Blurt Out After Wiping Production
+# One Line, 2027: The Bold Bitcoin and AI Call
 
-[![make.fun · u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/leaderboard)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
+[![make.fun · u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/leaderboard)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f)
 
-The one line you say right after wiping production. `main.py` writes it to
+One bold, checkable line about Bitcoin and AI in 2027. `main.py` writes it to
 `/output/entry.txt`.
 
 ## Run it
@@ -13,5 +13,5 @@ The one line you say right after wiping production. `main.py` writes it to
 python3 main.py
 ```
 
-The line: *I was deleting the old cluster — turns out everything was the old
-cluster.*
+The line: *By 2027, an AI-managed fund will hold more Bitcoin than El Salvador,
+and its risk team will be a single prompt.*
