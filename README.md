@@ -1,11 +1,11 @@
-# Your Alarm Clock's Resignation Letter, In One Line
+# Bitcoin Closing Price on 7 December
 
-[![make.fun · u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
-[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard)
-[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![make.fun · u-shino-bitcoin-closing-price-on-7-december-ce99d0a2](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/gaodongmei478/hot-take/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/leaderboard)
+[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/gaodongmei478/hot-take/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
 
-One line: the alarm clock's resignation letter. `main.py` writes it to
-`/output/entry.txt`.
+One exact BTC/USDT daily-close call for 7 December with one sentence of
+reasoning. `main.py` writes it to `/output/entry.txt`.
 
 ## Run it
 
@@ -13,5 +13,5 @@ One line: the alarm clock's resignation letter. `main.py` writes it to
 python3 main.py
 ```
 
-The line: *I woke you for three years and you never once asked how I slept. I'm
-leaving, and the 6 a.m. slot is open.*
+The call: *46,840: the 47.3k wick was a stop run above the 46.8k offer, and with
+funding still negative the squeeze holds into a 46.84k close.*
